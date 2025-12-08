@@ -5,7 +5,8 @@ param(
     [string]$ClientSecret = "",
     [string]$WebinarId = "",
     [string]$SiteName = "",
-    [string]$ListName = ""
+    [string]$ListName = "",
+    [string]$SharepointDomain = ""
 )
 
 # Initialize variables for later use
@@ -69,7 +70,7 @@ Write-Host "Total Registrants: $($registrants.value.Count)"
 
 # Récupérer le site
 $site = Invoke-RestMethod `
-  -Uri "https://graph.microsoft.com/v1.0/sites/erabliereapi.sharepoint.com:/sites/$SiteName" `
+  -Uri "https://graph.microsoft.com/v1.0/sites/$($SharepointDomain):/sites/$SiteName" `
   -Headers $Headers `
   -Method GET
 
