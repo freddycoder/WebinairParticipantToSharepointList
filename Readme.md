@@ -17,7 +17,7 @@ API permissions:
     - Sites.ReadWrite.All
     - User.Read
     - User.Read.All
-    - VirtualEventRegistration.Read.All
+    - VirtualEvent.Read.All
 
 ## Create application access policy to allow access to online meeting reports
 
